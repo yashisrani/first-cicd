@@ -9,7 +9,7 @@ public class HomeController {
     @GetMapping("/")
     public String home() {
         return """
-            Hello from CI/CD!
+            Hello from Java App!
             """;
     }
 
