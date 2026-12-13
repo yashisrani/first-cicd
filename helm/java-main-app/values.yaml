@@ -8,7 +8,7 @@ image:
   repository: yashisrani05/java-main-app
   pullPolicy: IfNotPresent
   # Overrides the image tag whose default is the chart appVersion.
-  tag: "49103988103"
+  tag: "49105941588"
 
 ingress:
   enabled: false
